@@ -1,17 +1,17 @@
-plugins {
-    id("com.android.application") version "8.9.2"
-    id("org.jetbrains.kotlin.android") version "2.1.10"
-}
-
-android {
-    namespace = "com.catvpn.app"
-    compileSdk = 35
-
-    defaultConfig {
-        applicationId = "com.catvpn.app"
-        minSdk = 23
-        targetSdk = 35
-        versionCode = 3
-        versionName = "0.3.0"
-    }
-}
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="false"
+        android:label="CAT VPN"
+        android:supportsRtl="true"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
